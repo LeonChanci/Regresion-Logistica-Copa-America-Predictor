@@ -1,0 +1,54 @@
+{
+  "equipos": [
+    "Brazil",
+    "Chile",
+    "Argentina",
+    "Ecuador",
+    "Paraguay",
+    "Colombia",
+    "Uruguay",
+    "Venezuela",
+    "Bolivia",
+    "Peru"
+  ],
+  "label_encoder_local_classes": [
+    "Argentina",
+    "Bolivia",
+    "Brazil",
+    "Chile",
+    "Colombia",
+    "Ecuador",
+    "Paraguay",
+    "Peru",
+    "Uruguay",
+    "Venezuela"
+  ],
+  "label_encoder_visitante_classes": [
+    "Argentina",
+    "Bolivia",
+    "Brazil",
+    "Chile",
+    "Colombia",
+    "Ecuador",
+    "Paraguay",
+    "Peru",
+    "Uruguay",
+    "Venezuela"
+  ],
+  "scaler_mean": [
+    3.5923566878980893,
+    4.407643312101911,
+    0.7197452229299363
+  ],
+  "scaler_scale": [
+    2.5859872611464967,
+    3.0073273870500254,
+    0.44912363219883294
+  ],
+  "input_features": [
+    "equipo_local_encoded",
+    "equipo_visitante_encoded",
+    "campo_neutral"
+  ],
+  "model_accuracy": 0.7083333134651184
+}
