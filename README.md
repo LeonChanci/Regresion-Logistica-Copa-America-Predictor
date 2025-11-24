@@ -53,7 +53,7 @@ Regresion-Logistica-Copa-America-Predictor/
 
 # Clonar el repositorio
 ```
-git clone https://github.com/tu-usuario/copa-america-predictor.git
+git clone https://github.com/LeonChanci/Regresion-Logistica-Copa-America-Predictor
 ```
 
 # Entrar a la carpeta
